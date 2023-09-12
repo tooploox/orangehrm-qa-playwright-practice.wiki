@@ -5,11 +5,11 @@
 ## 2. Login to App as a standard user / employee
 
 ## 3. Create Employee as an Admin 
-### Login as an Admin
-### Go to PIM page
-### 3cClick "Add" button
-### Fill add required fields
-### Save form
-### Check If user is added to the list
+1. Login as an Admin
+2. Go to PIM page
+3. Click "Add" button
+4. Fill add required fields
+5. Save form
+6. Check If user is added to the list
 
 
