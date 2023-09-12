@@ -10,6 +10,12 @@
 3. Click "Add" button
 4. Fill add required fields
 5. Save form
-6. Check If user is added to the list
+6. Check If user is added to the list (searching)
+
+
+
+
+
+
 
 
