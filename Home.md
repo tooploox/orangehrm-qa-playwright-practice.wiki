@@ -12,6 +12,10 @@
 5. Save form
 6. Check If user is added to the list (searching)
 
+## 4. Successful Employee login to App
+1. First time user login-information display check
+2. User is successfully logged in
+
 
 
 
