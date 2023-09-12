@@ -19,7 +19,6 @@
 4. User can edit Personal details
 5. User cannot edit restricted fields in Personal details
 6. User can add photo
-... --> ToDo
 
 
 
