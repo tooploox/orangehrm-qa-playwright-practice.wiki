@@ -12,9 +12,14 @@
 5. Save form
 6. Check If user is added to the list (searching)
 
-## 4. Successful Employee login to App
+## 4. Successful Employee login to App - employee privilages
 1. First time user login-information display check
 2. User is successfully logged in
+3. User can view Personal details page
+4. User can edit Personal details
+5. User cannot edit restricted fields in Personal details
+6. User can add photo
+... --> ToDo
 
 
 
