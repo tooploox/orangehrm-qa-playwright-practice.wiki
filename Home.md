@@ -2,15 +2,15 @@
 
 ## 1. Login to App as an Admin user
 
-## 2. Login to App as a standard user / employee
-
-## 3. Create Employee as an Admin 
+## 2. Create Employee as an Admin 
 1. Login as an Admin
 2. Go to PIM page
 3. Click "Add" button
 4. Fill add required fields
 5. Save form
 6. Check If user is added to the list (searching)
+
+## 3. Login to App as a standard user / employee
 
 ## 4. Successful Employee login to App - employee privilages
 1. First time user login-information display check
