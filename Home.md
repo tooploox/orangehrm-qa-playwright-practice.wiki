@@ -12,7 +12,7 @@
 
 ## 3. Login to App as a standard user / employee
 
-## 4. Successful Employee login to App - employee privilages
+## 4. Successful created Employee login to App - employee privilages
 1. First time user login-information display check
 2. User is successfully logged in
 3. User can view Personal details page
