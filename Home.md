@@ -11,7 +11,7 @@
 6. Check If user is added to the list (searching)
 
 ## 3. Login to App as a standard user / employee
-
+1. User is successfully logged in
 ## 4. Successful created Employee login to App - employee privilages
 1. First time user login-information display check
 2. User is successfully logged in
